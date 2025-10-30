@@ -1,0 +1,19 @@
+.main{
+    display: flex;
+    flex-direction: row;
+    padding: 0 3em 0 3em;
+    gap: 3em;
+}
+.left-section{
+    flex-grow: 1;
+}
+.right-section{
+    display: flex;
+    flex-direction: column;
+    padding: 1em;
+    width: 10em;
+    gap: 1em;
+}
+.item{
+    height: 100px;
+}

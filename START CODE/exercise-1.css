@@ -1,0 +1,12 @@
+.container{
+    margin: 0 10em 0 10em;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+header ,footer{
+    height: 100px;
+}
+main{
+    flex-grow: 1;
+}

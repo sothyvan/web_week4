@@ -1,0 +1,74 @@
+*{
+    color: white;
+    font-weight: 900;
+    font-family: 'Courier New', Courier, monospace;
+}
+body{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+    margin: 0 10em;
+    height: 100vh;
+}
+.box{
+    display: flex;
+    flex-grow: 1;
+    flex-direction: row;
+    gap: 1em;
+}
+.cube{
+    display: flex;
+    flex-direction: row;
+    flex-grow: 1;
+    flex-wrap: wrap;
+    gap: 1em;
+}
+
+header ,main ,section ,footer ,.item{
+    border-radius: 0.5rem;
+}
+
+header ,footer{
+    padding: 0.75em;
+}
+
+header{
+    background-color: #1e90ff;
+    box-shadow: 3px 3px 2px #0077ea;
+    flex-grow: 1;
+}
+
+main{
+    background-color: #3cb371;
+    box-shadow: 3px 3px 2px #2f8d59;
+    flex-grow: 1;
+    padding: 1em;
+}
+
+footer{
+    background-color: #4169e1;
+    box-shadow: 3px 3px 2px #1d44b8;
+    flex-grow: 1;
+}
+
+p{
+    margin: 0 0 1em 0;
+}
+
+.item{
+    background-color: #2f8d59;
+    box-shadow: 3px 3px 2px #226741;
+    padding: 1.5rem;
+    text-align: center;
+}
+.sidebar{
+    background-color: #ff6347;
+    box-shadow: 3px 3px 2px #e02200;
+    padding: 1em;
+    flex-grow: 1;
+}
+
